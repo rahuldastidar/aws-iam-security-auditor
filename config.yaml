@@ -1,0 +1,13 @@
+aws:
+  region: us-east-1
+  profile: security-audit
+  use_local_ai: true
+
+ollama:
+  host: http://127.0.0.1:11434
+  model: qwen2.5-coder:3b
+  timeout_seconds: 300
+
+audit:
+  flag_users_without_mfa: true
+  flag_active_access_keys_without_recent_use: true
