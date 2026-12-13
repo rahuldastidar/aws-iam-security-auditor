@@ -31,6 +31,6 @@ Findings:
             {"role": "system", "content": "You are a cautious AWS IAM security reviewer."},
             {"role": "user", "content": prompt},
         ],
-        options={"temperature": 0.1, "num_ctx": 8192},
+        options={"temperature": 0.1, "num_ctx": 2048},
     )
     return response.message.content or "No explanation returned."
