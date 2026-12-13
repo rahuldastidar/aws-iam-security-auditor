@@ -72,4 +72,4 @@ Reports are written to `reports/`.
 
 ## Known limitations
 
-This is an educational starter, not a replacement for IAM Access Analyzer, AWS Config, Security Hub, formal policy evaluation or a professional cloud security assessment. It does not calculate all effective permissions or inspect every AWS resource policy, SCP, permissions boundary, session policy, identity provider or service control. A wildcard heuristic can produce false positives and misses contextual risks. Findings require human validation.
+This is for educational purpose, not a replacement for IAM Access Analyzer, AWS Config, Security Hub, formal policy evaluation or a professional cloud security assessment. It does not calculate all effective permissions or inspect every AWS resource policy, SCP, permissions boundary, session policy, identity provider or service control. A wildcard heuristic can produce false positives and misses contextual risks. Findings require human validation.
